@@ -1,6 +1,6 @@
 # Magyar WWCI térkép
 
-Ez a projekt a Brandmeister TG 91 World Wide Check‑In magyar állomásainak térképes megjelenítését tartalmazza. A térkép az elmúlt 12 hónap naplózott bejelentkezései alapján készült, és kizárólag a Magyarországon található állomásokat jeleníti meg.
+Ez a projekt a Brandmeister TG 91 World Wide Check‑In magyar állomásainak térképes megjelenítését tartalmazza.
 
 **Élő térkép:**  
 https://zolee1988.github.io/bmtg91-wwci-hun/
