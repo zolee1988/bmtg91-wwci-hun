@@ -13,14 +13,13 @@ https://zolee1988.github.io/bmtg91-wwci-hun/
 - MarkerCluster a sűrűbb területek áttekinthető megjelenítéséhez  
 - Minden állomás popupja QRZ.com hivatkozást tartalmaz  
 - Automatikus állomásszámlálás  
-- Egyszerű, egyfájlos HTML megoldás  
-- Fekete fejléc magyar zászlóval és dátummal  
+- Egyszerű, egyfájlos HTML megoldás    
 
 ---
 
 ## Adatforrás
 
-A térkép a WWCI (World Wide Check‑In) utolsó 12 hónapjának naplózott adataiból készült.
+A térkép a WWCI (World Wide Check‑In) naplózott adataiból készült.
 
 A hívójelekhez tartozó városadatok a **radioid.net** adatbázisából származnak.  
 Ha egy állomás hibás helyen jelenik meg, annak oka általában a radioid.net‑en szereplő pontatlan vagy hiányos QTH‑adat.
@@ -32,7 +31,7 @@ A térkép ezeket az adatokból generált koordinátákat használja.
 
 ## Használat
 
-A projekt egyetlen HTML fájlból áll, nincs szükség telepítésre vagy build folyamatra.  
+A projekt egyetlen HTML fájlból áll, nincs szükség telepítésre.  
 A fájl böngészőben megnyitva azonnal működik.
 
 A térkép működéséhez internetkapcsolat szükséges, mivel a Leaflet és a MarkerCluster CDN‑ről töltődik be.
